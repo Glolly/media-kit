@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 501 201" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g transform="matrix(1,0,0,1,-1203.064508,-748.570004)">
+        <g transform="matrix(1,0,0,1,120.052086,0)">
+            <g transform="matrix(0.849074,0,0,0.717061,969.626653,459.430758)">
+                <rect x="133.54" y="403.228" width="589.055" height="280.031" style="fill:white;fill-opacity:0;"/>
+            </g>
+            <g transform="matrix(0.169428,0,0,0.169428,1058.64718,714.1699)">
+                <path d="M607.603,556.06C606.787,549.914 606.366,543.644 606.366,537.276C606.366,459.108 669.829,395.646 747.997,395.646C826.165,395.646 889.628,459.108 889.628,537.276C889.628,543.644 889.207,549.914 888.391,556.06L835.24,556.06C836.54,550.003 837.224,543.719 837.224,537.276C837.224,488.031 797.243,448.049 747.997,448.049C698.751,448.049 658.769,488.031 658.769,537.276C658.769,543.719 659.454,550.003 660.754,556.06L607.603,556.06ZM494.019,581.398L1000.881,581.398L1018.56,706.908L605.228,706.908L566.246,1040.669L929.543,1040.669L916.367,935.576L744.903,935.576L744.903,812.335L1026.824,812.335L1072.746,1166.597L423,1166.597L494.019,581.398Z" style="fill:rgb(15,160,226);"/>
+            </g>
+            <g transform="matrix(1,0,0,1,569.837235,507.591251)">
+                <g transform="matrix(96,0,0,96,966.023393,383.704821)">
+                </g>
+                <text x="686.087px" y="383.705px" style="font-family:'Poppins-Bold', 'Poppins';font-weight:700;font-size:96px;fill:rgb(17,69,92);">Glolly</text>
+            </g>
+        </g>
+    </g>
+</svg>
